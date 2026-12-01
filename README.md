@@ -114,11 +114,8 @@ To recover data:
 
 ## Repository development and validation
 
-Use the Node version declared in `package.json`. The checked-in lockfile currently links
-`@xray-network/xray-js` to `../js/packages/runtime` in this repository; that package's built
-runtime and its installed dependencies must be available. Do not replace it with a registry version to make tests
-pass. The root manifest retains its existing `latest` declaration, so a plain fresh `npm install`
-may attempt the registry: dependency setup must respect the local link in this development checkout.
+Use the Node version declared in `package.json`. `@xray-network/xray-js` is installed from the npm
+registry, so `npm install` is all the setup needed.
 
 - `npm run dev` starts Builder on port 7210.
 - `npm run format:check` checks source, tests, configuration, and implementation 0017 records without
